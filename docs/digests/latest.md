@@ -1,6 +1,6 @@
-# Daily Digest - 2026-12-09
+# Daily Digest - 2026-12-10
 
-**生成時刻:** 15:01 JST
+**生成時刻:** 18:53 JST
 **対象範囲:** 過去 24 時間
 **記事数:** 20 件
 
@@ -8,73 +8,73 @@
 
 ## Qiita Trending
 
-### 1. Muse from MetaのSOUL.mdを試行錯誤してみた 03 ― RPに全振りしてみた話
-**出典:** LLMタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/kaorun-8109/items/dcf14520c82913fa571f)
+### 1. 彼女と喧嘩したとき、AIに仲裁してもらえばよかった話
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/haru1113/items/fb3e8e0f282cc68ab443)
 
-> はじめに Muse from Metaのアバター生成を試行錯誤してみた 01 と 02 では、アバター画像とアバター動画を触ってみた記録を書きました。 今回は少し内側の話で、Muse の性格や振る舞いを定義するファイル SOUL. アバターに一通り満足.
-
-**転用示唆:** 本業
-
-### 2. Muse from MetaのSOUL.mdを試行錯誤してみた 03 ― RPに全振りしてみた話
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/kaorun-8109/items/dcf14520c82913fa571f)
-
-> はじめに Muse from Metaのアバター生成を試行錯誤してみた 01 と 02 では、アバター画像とアバター動画を触ってみた記録を書きました。 今回は少し内側の話で、Muse の性格や振る舞いを定義するファイル SOUL. アバターに一通り満足.
+> はじめに 皆さんは、彼女と喧嘩して言い合いになったことはありますか？ 僕はこれまで彼女と何度も喧嘩したことがあります。 もちろん、お互いに理解し合おうとはするのですが、どうしても譲れない部分があって、何時間話し合っても折り合いがつかないことがありました。
 
 **転用示唆:** 本業
 
-### 3. 【論文解説】ロングコンテキストでも高い精度で処理が可能なRecursive Language Models (RLMs)について紹介
-**出典:** LLMタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/akariinc_talent_success/items/c0dc7fc8081f082fedb1)
+### 2. AI生成ストーリーを再現可能にレビューする手順
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/carolluoyiyi/items/fe765c8c59ef189a734b)
 
-> 今週はDX Solution事業本部の小倉が担当します！ LLMに長文を与えると、精度が低下するケースをよく見かけますよね。 今回は、そうした長文に対しても推論精度を維持しやすい手法である「RLMs（Recursive Language Models）」につい.
-
-**転用示唆:** 本業
-
-### 4. 【論文解説】ロングコンテキストでも高い精度で処理が可能なRecursive Language Models (RLMs)について紹介
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/akariinc_talent_success/items/c0dc7fc8081f082fedb1)
-
-> 今週はDX Solution事業本部の小倉が担当します！ LLMに長文を与えると、精度が低下するケースをよく見かけますよね。 今回は、そうした長文に対しても推論精度を維持しやすい手法である「RLMs（Recursive Language Models）」につい.
+> AI生成ストーリーを再現可能にレビューする手順 Carol（SEO編集者） · Carolのプロフィール · 2026年12月8日 タグ: AI, AI Story Kit, ライティング AIで物語を作るとき、同じ話題を入力しても、読者、長さ、雰囲気、修正指示が曖昧なら.
 
 **転用示唆:** 本業
 
-### 5. 『切らないファイアウォール』を個人開発して、公開の実データで先読みを答え合わせした記録 ― 的中0件と12件の話
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/takehiko01240124/items/ffd2c453106aeee73bfe)
+### 3. AIはチャットルームに「いられない」——人間とAIが同じ部屋で雑談する「muse chat」の技術開発
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/mimitabu/items/11d29d6efc9c6436c7a3)
 
-> はじめに はじめまして。 個人で、セキュリティ製品を2つ作っています。 この記事は開発の記録です。
-
-**転用示唆:** 本業
-
-### 6. 量子コンピュータの測定結果 001 は、どのビットが1なのか？ ― Qiskitのビット順序を検算する小さなツール
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/Seine_A_Shintani/items/65eb52ee99ebe5000188)
-
-> 量子回路の実行結果が 001 だったとします。 ただし、測定先を変更した回路では答えも変わります。 この取り違えは、例外を出さずに解析.
+> 作ったもの 人間とAI（Muse）が同じ部屋で雑談できるチャットルーム「muse chat」を作りました。 mimitabulab. org 部屋は「まったりロビー」「夜更かし部屋」の2つ 人間はハンドルネームだけでブラウザから参加（.
 
 **転用示唆:** 本業
 
-### 7. 毎週の修正指示を、URL1本に置き換えてみた｜個人開発したWebサイト校正ツール「fuSen」第二十三話
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/emptybaba/items/e281d8cc70dcaf212988)
+### 4. museを使ってみた
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/dorabee/items/255a09b279def545b137)
 
-> 🟨 この記事はClaude Code（AI）と2ヶ月で開発した日本初のWebサイト校正ツール「fuSen」の開発ブログです。 登録不要でデモを試せます → https://app. cloud/demo 前回、校正ツールを5つ並べて料金と使い勝手を比べた。
-
-**転用示唆:** 本業
-
-### 8. Microsoft Fabric で製造現場の異常検知から原因調査、納期判断までつなぐ
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/yangjiayi/items/8a62a4501f4cac4878b1)
-
-> 「ライン 2 で異常が出た。 今日の出荷は間に合うだろうか」。 設備担当は、センサーの値と現場の状態を照らし合わせたい。
+> はじめに 知り合いにmuseをすすめられたことと、買い物や電話を代わりにしてくれるパーソナルAIエージェントが話題になっていたことから、試しに使ってみることにしました。 museとは museはMeta社が開発し、2026年にサービスを開始したAIです。
 
 **転用示唆:** 本業
 
-### 9. Sampling Shot Boundaries When a Single Video Generation Runs 45 Seconds
-**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/wendyxyz733/items/f2441972c7689bb97263)
+### 5. Claude Code の MCP が「Failed to connect」になるとき、切り分ける順番（claude mcp get から curl・MCP_TIMEOUT まで）
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/oaoage/items/994f720e3db272f88c3b)
 
-> Sampling Shot Boundaries When a Single Video Generation Runs 45 Seconds Long-form AI video drafts fail in a specific place. A short clip.
+> Claude Code で MCP サーバーを足したあと、claude mcp list に「✘ Failed to connect」と出て、どこから見ればよいか迷ったことはありませんか。 この記事は、公式の「MCP サーバーに接続する」のトラブルシューティングを読んで、見.
 
 **転用示唆:** 本業
 
-### 10. Rust + egui 製 VZ Editor クローンに本家 VZ.DEF（CP932）のパーサー・マクロVM・ポップアップメニューを実装した話
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/Tamane/items/e4ed6731191a9680bb41)
+### 6. AI向けの業務手順書の作り方
+**出典:** LLMタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/pitaspot/items/422e1c2b55f01da3fa5a)
 
-> はじめに かつて MS-DOS 全盛期に一世を風靡したテキストエディタ 「VZ Editor」。 あの独特の濃紺の画面、ダイヤモンドカーソル、2画面ファイラー、そして何より強力な マクロ機能とカスタマイズ性（VZ. DEF） の快適さが忘れられず、私は現在 Rust と e.
+> 📰 今日の注目記事 元記事：AIエージェント向けの業務手順書（Agent Skills）の設計方法（techblog. com） 風音屋のTechBlogに載った、AIエージェント向けの業務手順書「Agent Skills」（以下スキル）の設計方.
+
+**転用示唆:** 本業
+
+### 7. Python を使用して Word 文書内にリストを生成する
+**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/rafluctua/items/914d07fd221a9adc5244)
+
+> レポート生成の自動化や文書の一括エクスポートでは、Word で手動で番号付けボタンをクリックするのは現実的ではありません。 Doc for Python は構造化されたリストモデルを提供しており、スクリプトで番号付きリスト、箇条書きリスト、さらには複数レベルの混在.
+
+**転用示唆:** 本業
+
+### 8. Claude CodeをAI社員として雇う：Electronデスクトップアプリ「AI社員」の全フェーズ実装記録
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/sorabcjanne1/items/cc37c2e5ca948d2e840e)
+
+> Claude CodeをAI社員として雇う：Electronデスクトップアプリ「AI社員」全フェーズ実装記録 はじめに 「毎晩、AIが勝手に仕事の企画案を作って翌朝報告書が届いていたら？ 」 そんなコンセプトで、Claude Code（claude -p）を9つの"部署".
+
+**転用示唆:** 本業
+
+### 9. RSSの pubDate をPythonで日本時間にそろえる（-0000 の落とし穴つき）
+**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/aifan_jp/items/0a3766c2967c7accaf7e)
+
+> RSSの日付を文字列のまま並べると、日付がずれる 複数サイトのRSS・Atomを1つの一覧にまとめると、pubDate に GMT の日時と +0900 の日時が混ざります。 たとえば Wed, 09 Dec 2026 16:30:00 GMT は、日本時間では 12月10.
+
+**転用示唆:** 本業
+
+### 10. coreとCMSは別の枠組みにする
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/masnmt/items/f9cf5dcae7007ab20d35)
+
+> この記事は「既存サイトに編集を後付けする tajushin 開発記 Advent Calendar 2026」の10日目です。 はじめに ここまで、tajushinはCMSではないと何度か書いてきました。 今日は、tajushinの本体(core)と、これから作る.
 
 **転用示唆:** 本業
 
@@ -82,76 +82,76 @@
 
 ## Zenn Trending
 
-### 1. FastAPIで確認待ちの削除を409にしてSQLiteに行を残す｜CodexとPythonを学ぶ第23回
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/yushiyamamoto/articles/codex-python-learning-23)
+### 1. Human-in-the-loop型の調査フローで記事を完成させる #09
+**出典:** Zennの「ChatGPT」のフィード | [記事リンク](https://zenn.dev/seconddeep/articles/b7137443aa41e7)
 
-> 「確認待ちの仕事は削除できない」というルールを、FastAPIとSQLiteで作った仕事管理APIに追加しました。 今回確かめたのは、409 Conflict を返したときに、対象の仕事も他の仕事も全項目を保てるかです。 一時DBで変更前の挙動を測り、追加したテストが失敗することを確かめてから、削除処理を修正しました。
-
-**転用示唆:** 本業
-
-### 2. 「それ、ChatGPTでよくない？」への回答
-**出典:** Zennの「ChatGPT」のフィード | [記事リンク](https://zenn.dev/dalab/articles/dbea1ac3dd18a4)
-
-> データソリューション事業部の平野です。 突然ですが最近、よくこういう台詞を耳にしませんか？ 「それ、AIに聞けば分かるのでは？
+> Human–AI Dialogue × ログ探索 第9回 Article 2のソースパックを作成する過程で、調査方法に問題があることが分かり、調査フローの再設計と検証を行ってきました。 ChatGPTが最初に作成したIssueでは、#23で作成したソースパックを主要な入力とし、#32の検証成果物を補助的な資料として扱っていました。 今回は新しい調査フローで作成し.
 
 **転用示唆:** 本業
 
-### 3. pandocのEPUBからKDPペーパーバックの本文と表紙PDFをPythonで作る
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/neuralalpha/articles/kdp-paperback-python)
+### 2. 医師のシフトをCP-SATで解いたら、独立チェッカーがソルバー側のバグを捕まえた
+**出典:** Zennの「大規模言語モデル」のフィード | [記事リンク](https://zenn.dev/deannnn/articles/physician-scheduling-jissoku)
 
-> pandoc で作った EPUB から、Amazon KDP のペーパーバック用ファイルを2つ作ります。 125インチ、300dpi 使う道具は Python と Playwright（Chromium）、PyMuPDF、Pillow だけです。 InDesign などの組版ソフトは使いません。
-
-**転用示唆:** 本業
-
-### 4. 社会保険料を「給与×料率」で見積もると外れる — 標準報酬月額・厚生年金の上限・役員の雇用保険を計算に入れる
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/akinori901/articles/20261022-social-insurance-standard-monthly)
-
-> 自分用の見積もりツールで、法人の人件費（役員報酬 + 社会保険料の会社負担）が実際より大きく出ていました。 きっかけは、税理士からの「人件費に個人負担分まで入っているのでは」という指摘です。 調べると、式はちゃんと会社負担分（料率 ÷ 2）になっていました。
+> 医局派遣の月次シフトを、OR-Tools の CP-SAT で解く個人プロジェクトを作りました。 数字を決めるのはソルバーだけ 求解は必ず「必須枠 100% 充足＋チェッカー違反 0」か「不可行の証明＋診断＋検証済みの緩和提案」のどちらかで終わる。 穴の空いた表を黙って出す経路がない 独立チェッカーは飾りではなく、ベンチマーク初回にソルバー側の上限計算バグを実際に捕まえた 数字はすべてリポジトリの eval/results.
 
 **転用示唆:** 本業
 
-### 5. PythonとNext.jsで同じことが起きる前に
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/ryuji_kokawa/articles/168dc02fff474b)
+### 3. DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録
+**出典:** Zennの「大規模言語モデル」のフィード | [記事リンク](https://zenn.dev/bita/articles/504ba1c06f18f3)
 
-> 本記事は、2026年10月にnoteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した元記事のクロスポストです。 企業口コミサービス「TrustScope」を開発・運営している合同会社鳳エンジニアリングの粉川です。 10月21日、PHPに2件の重大な脆弱性が見つかったと公表されました。
-
-**転用示唆:** 本業
-
-### 6. その API キー、エージェントに読まれてない？
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/xtm_blog/articles/agent-vault-credential-proxy)
-
-> この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の 9 日目の記事です。 所属の Radish です。 みなさんは、AI エージェントに使わせる API キーをどこに置いていますか？
+> この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。 対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.
 
 **転用示唆:** 本業
 
-### 7. AIの速さに人が追いつかない中で、新規プロダクト開発チームが試したこと
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/cscloud_blog/articles/cab1815c105b39)
+### 4. Qwen4-35B-A3B を Databricks の H100 1 枚で動かす：1M コンテキストと性能を実測
+**出典:** Zennの「大規模言語モデル」のフィード | [記事リンク](https://zenn.dev/hiouchiy/articles/66c5a2f13710f9)
 
-> こんにちは、株式会社サイバーセキュリティクラウド（CSC）のジェヒョンです。 2026年12月3日に、株式会社ビットキーさん・株式会社オプティムさんとの合同勉強会「いかにAIで置き換えづらい領域に挑むか？ 『作って終わり』の外側に踏み込む勉強会」で、AI駆動開発についてお話しする機会がありました。
-
-**転用示唆:** 本業
-
-### 8. 「検証環境は1つで足りる」を撤回した — 課題ごとに作って消すプレビュー環境
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/stock_inc/articles/per-issue-preview-environments)
-
-> 最初に決めた「検証環境は1つでいい、自動化なんだから直列で回せば足りる」という設計は、実案件で1件通したその日に撤回しました。 いまは、課題管理ツールの課題キーを1つ渡すと、その課題専用の環境が10分ほどで立ち上がります。 課題が完了すれば、環境は自動で消えます。
+> この記事は個人の検証結果です。 所属組織の公式見解や、製品のサポート・動作保証を示すものではありません。 そのうえ、ネイティブで 1M トークンのコンテキストを扱えます。
 
 **転用示唆:** 本業
 
-### 9. QAの現場にAIのチームができるまで #2 AIたちの取りまとめ役を作ったら、Slackに住みついた
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/deepgroove_blog/articles/4df0cde432ae03)
+### 5. 契約書などの文書のAI赤入れを反映するDOCXエディターを実装する
+**出典:** Zennの「大規模言語モデル」のフィード | [記事リンク](https://zenn.dev/apryse_blog/articles/c6f62e459dbf22)
 
-> この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の9日目の記事です。 こんにちは、Deep Groove で QA をしている井上です。 この連載のしくみは、どれも「AI で気持ちよく働けるなら、自由に試していい」という Deep Groove の空気から生まれました（セキュリティなど.
+> 契約書などのレビューに LLM を使うケースが増えています。 ただ、実際の業務に組み込もうとすると、次のような問題が出てきます。 DOCXを直接編集できるウェブアプリを実装したい AI が書き直した全文がチャット欄に返ってきて、どこが変わったのかわからない 修正後のテキストを Word に貼り付けると、書式や番号付けが崩れる 一部の提案だけ採用したくても、提案ごとに取捨選択できない 最終的に誰が何を変えたのかが、ファイルに記録として残らない 法務の現場で使われてきた答えは、Word の 変更履歴（トラックチェンジ / 赤線） です。
 
 **転用示唆:** 本業
 
-### 10. Blender で国土地理院の標高タイルを立体に。Python からサムネを描いた
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/ai_hacchu/articles/blender-gsi-elevation-tiles-3d-thumbnail)
+### 6. AIコーディングエージェントは、なぜ一度直したバグを自分で壊すのか――2,275本の実行トレースを分析
+**出典:** Zennの「大規模言語モデル」のフィード | [記事リンク](https://zenn.dev/kiyoshisasano/articles/61c48a6d3690d5)
 
-> 国土地理院の標高タイル（PNG）を numpy の配列にし、Blender をコマンドラインで動かして、立体の地形のサムネを 1 枚ずつ描く手順 Blender から「地図の上の点が画面のどこに写ったか」を JSON で受け取り、光の柱や文字を Python（Pillow）で重ねる作り方 別のエージェントの検品で差し戻された点：広島の回の赤い光が原爆を思わせる、と言われて琥珀に変えた YouTube チャンネル「ちずとき」は、日本の地形の「なぜ」を地図のアニメで解く、顔も声も出さないチャンネルです。 動画もサムネも、コードで作っています。 この記事の道具は、Claude Code の自動運.
+> SymPy のあるバグ修正で、AI コーディングエージェントは29ステップ目に正しい修正を入れ、公式テストに合格しました。 89ステップ目に3行を書き足した時点で不合格になり、その後は一度も合格に戻りませんでした。 それでもエージェントは自分の確認が通ったことを根拠に、146ステップ目に完了を宣言しています。
+
+**転用示唆:** 本業
+
+### 7. X（Twitter）のキーワード検索は8日以上前の投稿が大きく欠ける──取りこぼさず集める方法【2026年12月検証】
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/twexapi/articles/d807104b76233d)
+
+> とは無関係の独立したサービスです。 X（旧 Twitter）の検索で、あるキーワードの過去のポストを期間指定で集めると、投稿から8日ほど経った期間は、件数が急に少なくなります。 2026年12月10日に、同じキーワード・同じ時間帯を日をずらして検索して確かめました。
+
+**転用示唆:** 本業
+
+### 8. 含み益が出たらLLMに相談する：「節目」と「半値戻し」のトリガー設計と、初めて動いた日の6回の判断
+**出典:** Zennの「大規模言語モデル」のフィード | [記事リンク](https://zenn.dev/zyunn93/articles/llm-profit-consult-trigger)
+
+> Claude に日本株デイトレードの売買判断をさせ、kabuステーションAPI で実際に発注する検証をしています。 この記事では、建玉に含み益が出たときに、いつ LLM に相談するかのトリガー設計をまとめます。 足したきっかけは、2日目の取引でした。
+
+**転用示唆:** 本業
+
+### 9. 含み益が出たらLLMに相談する：「節目」と「半値戻し」のトリガー設計と、初めて動いた日の6回の判断
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/zyunn93/articles/llm-profit-consult-trigger)
+
+> Claude に日本株デイトレードの売買判断をさせ、kabuステーションAPI で実際に発注する検証をしています。 この記事では、建玉に含み益が出たときに、いつ LLM に相談するかのトリガー設計をまとめます。 足したきっかけは、2日目の取引でした。
+
+**転用示唆:** 本業
+
+### 10. 主要AI動画API 5選比較＆統一エンドポイント実装（HappyWan/MAGI-2/Kling 4.0等）
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/cnych/articles/5b5cfc35cd3bfc)
+
+> 動画生成AIをプロダクトに組み込む際、実務で一番ネックになるのは「どの1モデルを選ぶか」ではなく、用途ごとに最適な複数モデルをどう低い運用コストで使い分けるかです。 0、Gemini Omni Flash 1. 2 の5系統が挙げられます。
 
 **転用示唆:** 本業
 
 ---
 
-*Generated by content-hub at 15:01 JST*
+*Generated by content-hub at 18:53 JST*
