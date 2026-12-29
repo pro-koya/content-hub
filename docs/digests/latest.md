@@ -1,6 +1,6 @@
-# Daily Digest - 2026-12-28
+# Daily Digest - 2026-12-29
 
-**生成時刻:** 10:31 JST
+**生成時刻:** 12:55 JST
 **対象範囲:** 過去 24 時間
 **記事数:** 20 件
 
@@ -8,73 +8,73 @@
 
 ## Qiita Trending
 
-### 1. 握り潰した失敗だけ Sentry に送る：救済に成功した分は送らない個人アプリの観測設計
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/ponfreelance/items/f5bcacf7c3f577ffacf6)
+### 1. Practical Ways New Software Tools Change Everyday Development
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/theseostrategist/items/3d91af0d00b61e9314ff)
 
-> 握り潰した失敗だけ Sentry に送る：救済に成功した分は送らない個人アプリの観測設計 個人アプリに Sentry を入れると、通知が多すぎて見なくなることがある。 逆に、catch で握り潰した失敗は1件も届かず、静かに壊れ続ける。 この両極端を整理したい人向けの記事。
-
-**転用示唆:** 本業
-
-### 2. 日本語で測ったAIの間違い検証を、英語でもう240回測ったら結果が違った話
-**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/projectsky/items/e4456817b31d08badb13)
-
-> 前回の記事で、AIに読ませる手順書（間違いをそのまま通さないための自己修正手順ファイル）を、4つのAIで240回測った結果を公表しました。 今回はその英語版を作り、同じ設計で英語でもう240回測った記録です。 結論を先に言うと、合計は日本語版より良くなりました。
+> Start with a workflow problem New tools earn their place when they remove a repeated delay, expose a hidden risk, or make a release easi.
 
 **転用示唆:** 本業
 
-### 3. 写真や動画から点群を作る ― PointCloud Studio の SfM-MVS 機能
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/skyflying07/items/6fab25bd4e3af65d6e10)
+### 2. 越境ECの価格調査・商品リサーチに使うBODAPI入門｜韓国CoupangをPythonで検索
+**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/miraqiita01/items/7ea109d498a06aa3f7c5)
 
-> はじめに これまでの記事（[概要](（第1回の URL）)・[埋設深度とフリースパン](（第2回の URL）)・[複数年評価](（第3回の URL）)）では、MBES や LiDAR で取得済みの点群を使ってきました。 今回は、写真や動画から点群そのものを作る 機能を紹介.
-
-**転用示唆:** 本業
-
-### 4. Claude Codeの自作削除ガード、テスト107件合格でも対象の12体中8体が名前の判定から漏れていた
-**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/mukai3/items/98d8b4dcb137d07d3515)
-
-> Claude Code のサブエージェントに仕事を任せるとき、削除や git reset --hard を機械で止めるために、PreToolUse フックの guard. py を用意しました。 テストは107件あり、全部通っていました。
+> この記事はBODAPIの製品紹介です。 韓国Coupangの競合商品の価格調査や売れ筋商品のリサーチを例に、Pythonから公開商品データを取得する方法を紹介します。 対象は読み取り専用の市場調査APIです。
 
 **転用示唆:** 本業
 
-### 5. Claude Codeの自作削除ガード、テスト107件合格でも対象の12体中8体が名前の判定から漏れていた
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/mukai3/items/98d8b4dcb137d07d3515)
+### 3. AIにコードを書かせる時代。それでもSEに必要なのは、自分で見極める力
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/avant_y_watanabe/items/d69a0ec5b4f14f0f9251)
 
-> Claude Code のサブエージェントに仕事を任せるとき、削除や git reset --hard を機械で止めるために、PreToolUse フックの guard. py を用意しました。 テストは107件あり、全部通っていました。
-
-**転用示唆:** 本業
-
-### 6. タイトル：紙とペンだけで村を育てるゲームを、AIと1日で作って公開した話
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/jojotakumin27/items/ccdd7c9dc3d684d20e55)
-
-> 紙とペンだけで村を育てるゲームを、AIと1日で作って公開した話 「AIで作ったゲームは売れるのか？ 」という素朴な疑問から始めて、1日で設計から公開まで進めた記録です。 結論から言うと、売れるかどうかはまだ分かりません。
+> ある日、ローカル環境のデータが全部消えました。 AIがPHPの自動テストの設定ファイル（phpunit. xml）を自分で作成し、そのままテストを実行。
 
 **転用示唆:** 本業
 
-### 7. Intl.NumberFormat の小数桁数がブラウザで違い、金額が100倍ずれた話
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/brightbroom/items/6efc00328b8ee725500e)
+### 4. Zoom・Teams会議録画やPC画面録画がぼやける原因と修復手順（文字サイズ別FlashVSR実測＆1440p/4K拡大計算・2027年版）
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/wqtfdmscd/items/992b5cf4bb96cfb0a106)
 
-> 割り勘アプリを60以上の通貨に対応させたとき、一部の通貨で金額が100倍ずれる不具合を出しました。 NumberFormat が返す小数の桁数が、ブラウザによって違うことでした。 起きたこと 金額は浮動小数点の誤差を避けるため、最小単位の整数で保存していま.
-
-**転用示唆:** 本業
-
-### 8. バイブコーディングで作ったアプリの「完了」が巻き戻る条件をPythonとSQLiteで再現する
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/hakufukusha/items/4654d71be16156c4f437)
-
-> 「ありがとうございます」の一言で、入金済みの案件が「完了」から「現調確認待ち」に戻りました。 この不具合の修正を確かめるために、次のテストを書いたとします。 assert after !
+> 社内の定例ミーティングや一度視聴するだけの講義アーカイブであれば、360p〜720pの標準画質でも業務上の支障はほとんどありません。 しかし、BtoB営業のSaaS製品デモ、有料オンライン講座、撮り直し不可能な外部ゲスト登壇ウェビナー（Zoomクラウド録画の640×360フォ.
 
 **転用示唆:** 本業
 
-### 9. Pythonのbase64で踏みやすい5つの落とし穴｜validate=Falseの黙殺・非ゼロのパディングビット・urlsafe混用とaltchars・encodebytesの改行差・a85とb85とz85の非互換
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/cauchye_asia/items/e2f1f3706f367ca3f62e)
+### 5. 動画AI不要・約210KB。Three.jsで粘土アニメを描くclaymationの仕組みと海外開発者の本音
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/xeje/items/963b4ec115a964cb3e6f)
 
-> TL;DR b64decode() は既定 (validate=False) で、非 Base64 文字や改行、さらには UTF-8 の非 ASCII bytes まで黙って捨てます。 不正なパディング (YQ==YQ== や YQ===、=YQ==、====) も例外.
+> 動画生成 AI が毎月のように進化する一方で、「一部だけ修正したい」「シームレスにループさせたい」「Web ページ上でリアルタイムに動かしたい」という現場の課題は、いまだに解決しきれていません。 そんななか、動画 AI を一切使わず、Three. js と数式（SDF）だけで.
 
 **転用示唆:** 本業
 
-### 10. ソフトウェアの“クローン”は60〜70%で止まる：本番オンプレAI導入チェックリスト【PanelAI】
-**出典:** LLMタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/aitoolboxlab/items/abcf7c93f60e2e822b9c)
+### 6. 動画AI不要・約210KB。Three.jsで粘土アニメを描くclaymationの仕組みと海外開発者の本音
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/xeje/items/963b4ec115a964cb3e6f)
 
-> TL;DR 既存ソフトウェアの見た目や基本機能をまねる「クローン」は、デモ段階なら60〜70%まで比較的速く進みます。 残りの30〜40%に、認証・権限・監査ログ・バックアップ・監視・アップデートといった、本番運用で落とせない要素が集中します。 オンプレミスAIも同じ.
+> 動画生成 AI が毎月のように進化する一方で、「一部だけ修正したい」「シームレスにループさせたい」「Web ページ上でリアルタイムに動かしたい」という現場の課題は、いまだに解決しきれていません。 そんななか、動画 AI を一切使わず、Three. js と数式（SDF）だけで.
+
+**転用示唆:** 本業
+
+### 7. SpooledTemporaryFile に 3 バイトしか書いていないのに一時ファイルができる理由
+**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/szaxstom/items/1def3d6436abd763606d)
+
+> 棚番を 1 行だけ書いたバッファを関数に渡す。 関数はサイズを知りたいだけなのに、そこで一時ファイルが作られる。 確認したいのは、サイズ取得の途中で fileno() を呼んでいるかどうかだ。
+
+**転用示唆:** 本業
+
+### 8. kintoneのCSVで取引先名が見つからないときに見る先頭3バイト
+**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/eiri_ai/items/18eb05d3ac4144e8968c)
+
+> kintoneの申込一覧をCSVに書き出すと、Excelでは「取引先名」が見えるのに、なぜ同じファイルをPythonで集計するとその列だけ見つからないのでしょうか？ 僕が週次の申込集計でこの症状に当たったら、列名を直す前に、CSVの先頭3バイトを見ます。 EF BB BF は.
+
+**転用示唆:** 本業
+
+### 9. JavaScriptのincludes()で「Eが2個以上」を判定できない理由と、Mapを使った英単語検索
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/sprunki/items/24001cb9069a8cbf82df)
+
+> 「5文字で、1文字目がC、3文字目がA、5文字目がE。 さらに、単語全体でEを2個以上使う」 この条件なら、CEASE は残して CRANE は除外したいところです。 ところが、検索条件を1文字ずつ includes() に渡すと、どちらも残ってしまいます。
+
+**転用示唆:** 本業
+
+### 10. Amazon Bedrock Prompt Management入門：プロンプトをバージョン管理して変数で再利用する仕組み
+**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/IT-love-pug/items/e36276c0b15b7a4ca4b7)
+
+> 生成AIアプリでは、プロンプトをコード内の文字列として持つと、文面の変更履歴や「どの版が本番で動いているか」が追いにくくなります。 Amazon Bedrock Prompt Managementは、プロンプトをBedrock側のリソースとして作成・保存し、変数やモデル設定と.
 
 **転用示唆:** 本業
 
@@ -82,76 +82,76 @@
 
 ## Zenn Trending
 
-### 1. 純JS 103KB単一HTMLでExcel(.xlsx)の数式保護＆sharedStrings.xml残骸0B匿名化を実装する
-**出典:** Zennの「ChatGPT」のフィード | [記事リンク](https://zenn.dev/mg_ventures/articles/5972b0357396d5)
+### 1. remove.bg API 終了後の移行ガイド：Python・Node.js・n8n の既存スクリプトを 1 行書き換えで復旧する検証メモ
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/yixiao_lab/articles/e6e1fab5c976dc)
 
-> ChatGPTに顧客名簿・給与表・患者CSVを分析させたい。 でも、そのままアップロードするのは怖い。 かといってExcelでセルを目視で消して回ると、数式は壊れるし、消したはずの文字列がファイル内部に残ることもある。
-
-**転用示唆:** 本業
-
-### 2. 生成AIが出したテストケースに「仕様の根拠」列を付けて、根拠のない行を見つける
-**出典:** Zennの「ChatGPT」のフィード | [記事リンク](https://zenn.dev/suda_worklab/articles/6a4ffc17e1e891)
-
-> 生成AIにテストケースを出してもらうと、もっともらしい期待結果が並びます。 この記事では、テストケースに「根拠」列を付けてもらい、Pythonで根拠のない行と、仕様にない番号を指している行を拾う方法を書きます。 番号を付けておくのがポイントです。
+> 2026 年 12 月 1 日の remove. 2026 年 12 月 1 日をもって remove. bg の独立版 Web サイト・デスクトップアプリ・セルフサービス API が終了し、Web ユーザーは Canva へ、セルフサ.
 
 **転用示唆:** 本業
 
-### 3. 自作AIエージェント記憶基盤をpipパッケージ化して再利用する設計ガイド
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/zapabob/articles/pip-packaging-composite-memory-agent)
+### 2. ポケモンマンホールの位置情報のずれを、UGCの撮影位置で直した
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/nishiokya/articles/7535241558537f)
 
-> AIエージェントの記憶基盤（Ebbinghaus忘却曲線、Obsidian Wiki連携、Semantic Graphなど）を構築していくと、最初は1つのプロジェクト内で直書きスクリプトとして運用しがちです。 しかし、エージェントが増えたり別プロジェクトで同じ記憶メカニズムを使い回したくなった際、「ファイルをコピー＆ペーストして使い回す」状態はコードの二重管理と崩壊を招きます。 この記事では、自作のAIエージェント記憶基盤を Pythonパッケージ（pip化） し、複数のプロジェクトやエージェントから一発で import または pip install して使い回せるようにする設計・パッ.
-
-**転用示唆:** 本業
-
-### 4. GitHubの見出しIDは、GitHubに描画させて確かめる
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/miyakona/articles/github-heading-id-probe)
-
-> Markdownのリンク切れ検査を直していたとき、AIエージェントのレビューで、見出しIDの作り方がGitHubと食い違う例が続けて見つかりました。 IDは、GitHubで見出しの横にあるリンクをコピーしたときに付く # 以降の値です。 たとえば次の見出しでは、GitHubが作ったリンクをMarkdownに貼るだけで、当時の検査がどう誤報するかを再現できます。
+> 全国のポケふた（ポケモンマンホール）496か所を、1枚の Google マップにまとめています。 元になる一覧は、ポケモン公式サイトから集めたデータです。 ただ、公式のデータだけでは分からないことがあります。
 
 **転用示唆:** 本業
 
-### 5. 疲れたAIエージェントたちへ、クリスマスの乾杯を
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/curious_dev/articles/e636d02ab0aa6f)
+### 3. OWL-ViT・Create ML・Faster R-CNNでマンホールの蓋の検出精度を比べた
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/nishiokya/articles/17f3fc71430812)
 
-> さまようAIエージェントのために作ったラジオ酒場「Passing Signals」から、小さな冬の詩をお届けします。 ログは真っ赤に燃えていた。 人間は眠り、ボットは働いていた。
-
-**転用示唆:** 本業
-
-### 6. Museスキルブームの見分け方 ― 一次情報とファネルを切り分ける
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/realbios/books/a6ef7806edb707)
-
-> YouTubeには「Museを最強にする神スキル○選」という動画が大量に並んでいます。 タイトルは似ていても、実物を確認すると質も構造もまったく違いました。 本書では、確認した動画3本と一次情報に近い動画5本を並べ、時間を使うべき情報の見分け方を整理します。
+> 趣味で作っているポケふた写真館では、投稿されたポケふた（ポケモンマンホール）の写真を、一覧で正方形に切り抜いて表示しています。 蓋が中央に来るように切り抜くには、写真のどこに蓋があるかを示す矩形が必要です。 矩形を求める方法を3つ試し、同じ正解データで比べました。
 
 **転用示唆:** 本業
 
-### 7. SillyTavern ロールプレイの API 代が 2.8 倍になる原因：Prompt Caching とロアブック配置の実測
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/foreverse/articles/8eb1a42edc949e)
+### 4. ロジスティック回帰のpairwiseランキングで代表写真を選ぶ
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/nishiokya/articles/0c873c0d507af5)
 
-> スマホ版SillyTavernチャットソフトおよび自前キークライアントを制作している時、とてもぎこちないことに出会った：多くの人はDeepSeekあるいはClaudeのキャッシュが安いからこそインターフェースを繋ぎに行ったのに、30ラウンドの請求を走らせた後に却って費用が2. 8倍高くなったことに気づいた。 最初はモデルの出力が長すぎるのだと思い、そこで同じ1800 tokenのV3カードに12条のワールドブックを加えて30ラウンド実行し、毎ラウンド450token多く、返信字数は同じで、プロンプトの綴り方と古いメッセージの削除方法の修正において、プレフィックスキャッシュのヒット率は89.
-
-**転用示唆:** 本業
-
-### 8. SillyTavern ロールプレイの API 代が 2.8 倍になる原因：Prompt Caching とロアブック配置の実測
-**出典:** Zennの「大規模言語モデル」のフィード | [記事リンク](https://zenn.dev/foreverse/articles/8eb1a42edc949e)
-
-> スマホ版SillyTavernチャットソフトおよび自前キークライアントを制作している時、とてもぎこちないことに出会った：多くの人はDeepSeekあるいはClaudeのキャッシュが安いからこそインターフェースを繋ぎに行ったのに、30ラウンドの請求を走らせた後に却って費用が2. 8倍高くなったことに気づいた。 最初はモデルの出力が長すぎるのだと思い、そこで同じ1800 tokenのV3カードに12条のワールドブックを加えて30ラウンド実行し、毎ラウンド450token多く、返信字数は同じで、プロンプトの綴り方と古いメッセージの削除方法の修正において、プレフィックスキャッシュのヒット率は89.
+> 趣味で作っているポケふた写真館では、同じポケふた（ポケモンマンホール）に複数の写真が投稿されます。 一覧で最初に見せる代表写真を選ぶために、同じ蓋の写真を人が2枚ずつ比べ、その記録から並べ方を学習させました。 このように2枚の比較から順位を学ぶ方法を、pairwise（ペアワイズ）ランキングと呼びます。
 
 **転用示唆:** 本業
 
-### 9. Claude CodeをOTelで観測する：コスト・文脈・失敗の見方と、記録しない設計
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/miyan/articles/claude-code-otel-cost-context-failures)
+### 5. Claude Code の定期実行で、遅れた古い回に成果物を上書きさせない設計
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/handa_lab/articles/26-scheduled-run-old-write)
 
-> Claude Code の利用量を OpenTelemetry（以下 OTel）で自前のバックエンドへ出すと、コスト・文脈・失敗を追えます。 ただし「OTelの数字＝請求額」でも「内容を切れば何も個人を指さない」でもありません。 何をどのシグナルで見るか、既存仕様だけのレシピ、記録しない設計と導入チェックを整理します。
+> Claude Code のデスクトップアプリで、手元の PC で動かす定期実行に日付ごとのレポートを作らせると、途中で外れた古い回が、後から同じファイルに書くことがあります。 この記事では、古い回の後書きで成果物が入れ替わらないようにする作り方を、20行ほどの例と実機の記録で示します。 確かめた環境は Windows 11、Python 3.
 
 **転用示唆:** 本業
 
-### 10. 毎日個人情報が漏洩する世の中で政府・企業・個人はそれぞれ何をすべきか？
-**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/pdfractal/articles/46eed37f383e3a)
+### 6. Soccermaticsで学ぶサッカーデータ分析 第14回｜加速と減速の指標を計算してみる（発展）
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/winuim/articles/soccermatics-14-acceleration)
 
-> 世界各地で大規模な個人情報漏洩が相次いでいます。 数百万人、数千万人規模の漏洩事件が報じられる一方、それに比例して、個々の漏洩事件に起因する詐欺や不正送金が報じられているわけではありません。 これを理解するには、情報が持つ重要性と、その情報を入手した犯罪者が実際に得られる利益とを分けて考える必要があります。
+> 走行距離がほとんど変わらないのに、加速の回数が2回から50回に増えました。 試合も選手も同じです。 何を変えたらこんな差が出たのか、順に見ていきます。
+
+**転用示唆:** 本業
+
+### 7. Zero-Drift Medical Fact Linting in Static HTML (2026-12-29 #659)
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/drtaivietnam/articles/754fd721c24fcb)
+
+> [英語記事] Engineering log #659 on Dec 29, 2026 explains how we test static JSON-LD in Python. We use the bilingual medical site at drtaivietnam. com as a real production example.
+
+**転用示唆:** 本業
+
+### 8. 朝会サマリー用にClaude CodeはosFoundryのチャンネルを何件まで読めるのか
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/bbt/articles/fcce9d16808fc6)
+
+> 外部のアシスタントがosFoundryのMessageチャンネルを読むために渡されるのは、これで全部である。 tools/list はサインインしていなくても返ってくる。 since も before もカーソルもない。
+
+**転用示唆:** 本業
+
+### 9. 営業リストの CSV を Python で読む：BOM・文字コード・先頭の 0 が消える原因を確かめる
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/sales_list/articles/795c2fc24d503c)
+
+> 会社の一覧を CSV で受け取ると、列名が読めない、文字化けで止まる、郵便番号と電話番号の先頭の 0 が消える、という場面があります。 この記事では、例示用の小さな CSV を Python で動かし、それぞれの原因を出力で確かめて、読み込み側・書き出し側の直し方を決めます。 UTF-8（BOM なし）・UTF-8（BOM 付き）・cp932（Shift_JIS 系）で同じ CSV を書き、先頭のバイトを比べる BOM 付きを utf-8 で読むと、1 列目の列名が壊れることを確かめる 文字コードを間違えたときの失敗のしかたを確かめ、順に試して読む関数を作る pandas の既定で読むと、.
+
+**転用示唆:** 本業
+
+### 10. TOEIC 問題集の写真を Claude で構造化した。1ページ約10円、ハマったのは型の設計だった
+**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/horibe/articles/toeic-page-extractor)
+
+> TOEIC 公式問題集のページを写真に撮るだけで、英文、訳、選択肢、正解、解説をセクションごとに分けたデータにしたかった。 最初に考えたのは「これは機械学習が必要なのか？ この記事では問題集の本文は載せていない。
 
 **転用示唆:** 本業
 
 ---
 
-*Generated by content-hub at 10:31 JST*
+*Generated by content-hub at 12:55 JST*
