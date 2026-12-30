@@ -1,6 +1,6 @@
-# Daily Digest - 2026-12-29
+# Daily Digest - 2026-12-30
 
-**生成時刻:** 12:55 JST
+**生成時刻:** 11:05 JST
 **対象範囲:** 過去 24 時間
 **記事数:** 20 件
 
@@ -8,73 +8,73 @@
 
 ## Qiita Trending
 
-### 1. Practical Ways New Software Tools Change Everyday Development
-**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/theseostrategist/items/3d91af0d00b61e9314ff)
+### 1. 2026年AIゲーム開発のAgent Skills・MCP構成：Claude Code / CodexでUI・3Dアセット・20プラットフォーム公開まで回す4点セット
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/Go1c/items/b194cfca147886a7f044)
 
-> Start with a workflow problem New tools earn their place when they remove a repeated delay, expose a hidden risk, or make a release easi.
-
-**転用示唆:** 本業
-
-### 2. 越境ECの価格調査・商品リサーチに使うBODAPI入門｜韓国CoupangをPythonで検索
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/miraqiita01/items/7ea109d498a06aa3f7c5)
-
-> この記事はBODAPIの製品紹介です。 韓国Coupangの競合商品の価格調査や売れ筋商品のリサーチを例に、Pythonから公開商品データを取得する方法を紹介します。 対象は読み取り専用の市場調査APIです。
+> [英語記事] 原文（英語完全版）：https://blog. games/posts/ai-game-skills. html Lumio 開発ツールガイド（日本語 Wiki）：https://wiki.
 
 **転用示唆:** 本業
 
-### 3. AIにコードを書かせる時代。それでもSEに必要なのは、自分で見極める力
-**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/avant_y_watanabe/items/d69a0ec5b4f14f0f9251)
+### 2. 英語の卒論・技術発表スライド（Speaker Notes）を棒読みっぽくしない言い換えとトーン調整メモ
+**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/davis43131/items/4b6c8614c89755a9219b)
 
-> ある日、ローカル環境のデータが全部消えました。 AIがPHPの自動テストの設定ファイル（phpunit. xml）を自分で作成し、そのままテストを実行。
-
-**転用示唆:** 本業
-
-### 4. Zoom・Teams会議録画やPC画面録画がぼやける原因と修復手順（文字サイズ別FlashVSR実測＆1440p/4K拡大計算・2027年版）
-**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/wqtfdmscd/items/992b5cf4bb96cfb0a106)
-
-> 社内の定例ミーティングや一度視聴するだけの講義アーカイブであれば、360p〜720pの標準画質でも業務上の支障はほとんどありません。 しかし、BtoB営業のSaaS製品デモ、有料オンライン講座、撮り直し不可能な外部ゲスト登壇ウェビナー（Zoomクラウド録画の640×360フォ.
+> はじめに 情報系の学部4年です。 卒論の中間発表や、個人開発で作ったツールをオンライン LT（Lightning Talk）で英語発表することになったとき、スライドの Speaker Notes（発表原稿） を ChatGPT に下書きしてもらうことがあります。
 
 **転用示唆:** 本業
 
-### 5. 動画AI不要・約210KB。Three.jsで粘土アニメを描くclaymationの仕組みと海外開発者の本音
-**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/xeje/items/963b4ec115a964cb3e6f)
+### 3. 英語の卒論・技術発表スライド（Speaker Notes）を棒読みっぽくしない言い換えとトーン調整メモ
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/davis43131/items/4b6c8614c89755a9219b)
 
-> 動画生成 AI が毎月のように進化する一方で、「一部だけ修正したい」「シームレスにループさせたい」「Web ページ上でリアルタイムに動かしたい」という現場の課題は、いまだに解決しきれていません。 そんななか、動画 AI を一切使わず、Three. js と数式（SDF）だけで.
-
-**転用示唆:** 本業
-
-### 6. 動画AI不要・約210KB。Three.jsで粘土アニメを描くclaymationの仕組みと海外開発者の本音
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/xeje/items/963b4ec115a964cb3e6f)
-
-> 動画生成 AI が毎月のように進化する一方で、「一部だけ修正したい」「シームレスにループさせたい」「Web ページ上でリアルタイムに動かしたい」という現場の課題は、いまだに解決しきれていません。 そんななか、動画 AI を一切使わず、Three. js と数式（SDF）だけで.
+> はじめに 情報系の学部4年です。 卒論の中間発表や、個人開発で作ったツールをオンライン LT（Lightning Talk）で英語発表することになったとき、スライドの Speaker Notes（発表原稿） を ChatGPT に下書きしてもらうことがあります。
 
 **転用示唆:** 本業
 
-### 7. SpooledTemporaryFile に 3 バイトしか書いていないのに一時ファイルができる理由
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/szaxstom/items/1def3d6436abd763606d)
+### 4. AI時代に、あえて営業からエンジニアを目指した理由
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/yudai_kikuya/items/8cd3c556bd86c40b57e6)
 
-> 棚番を 1 行だけ書いたバッファを関数に渡す。 関数はサイズを知りたいだけなのに、そこで一時ファイルが作られる。 確認したいのは、サイズ取得の途中で fileno() を呼んでいるかどうかだ。
-
-**転用示唆:** 本業
-
-### 8. kintoneのCSVで取引先名が見つからないときに見る先頭3バイト
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/eiri_ai/items/18eb05d3ac4144e8968c)
-
-> kintoneの申込一覧をCSVに書き出すと、Excelでは「取引先名」が見えるのに、なぜ同じファイルをPythonで集計するとその列だけ見つからないのでしょうか？ 僕が週次の申込集計でこの症状に当たったら、列名を直す前に、CSVの先頭3バイトを見ます。 EF BB BF は.
+> はじめに 営業からエンジニアへの転職を目指している。 そんな話をAIに触れている人にすると、こんなことを言われる。 「え、今ならAIで作れるじゃん？
 
 **転用示唆:** 本業
 
-### 9. JavaScriptのincludes()で「Eが2個以上」を判定できない理由と、Mapを使った英単語検索
-**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/sprunki/items/24001cb9069a8cbf82df)
+### 5. 2026年の振り返り：データ基盤とAI駆動開発と、個人開発23本
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/threebottoles/items/d9a1714208e7e8c67f32)
 
-> 「5文字で、1文字目がC、3文字目がA、5文字目がE。 さらに、単語全体でEを2個以上使う」 この条件なら、CEASE は残して CRANE は除外したいところです。 ところが、検索条件を1文字ずつ includes() に渡すと、どちらも残ってしまいます。
+> 今年最後の記事として、2026年を振り返ってみます。 SIerでデータ基盤まわりの仕事をしながら、家ではClaude Codeで個人開発をしていた一年でした。 書いたもの Qiitaの2026年振り返りレポート（集計期間は1月1日〜12月25日）によると、今年書いた記事は1.
 
 **転用示唆:** 本業
 
-### 10. Amazon Bedrock Prompt Management入門：プロンプトをバージョン管理して変数で再利用する仕組み
-**出典:** Pythonタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/IT-love-pug/items/e36276c0b15b7a4ca4b7)
+### 6. NVLink なしの 2× RTX 3090 (PCIe 4.0) で TP=2 が PP=2 を全項目で上回った話（All-Reduce 156→104 回削減と 2× A6000 NVLink 実測比較）
+**出典:** LLMタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/wjsghk7664/items/3a7ad311bfb5d5a92660)
 
-> 生成AIアプリでは、プロンプトをコード内の文字列として持つと、文面の変更履歴や「どの版が本番で動いているか」が追いにくくなります。 Amazon Bedrock Prompt Managementは、プロンプトをBedrock側のリソースとして作成・保存し、変数やモデル設定と.
+> コンシューマ用のマザーボードに RTX 3090 を 2 枚挿していると、NVLink ブリッジなし、しかも P2P（Peer-to-Peer）も通らない PCIe 接続になりがちです。 こういう構成だと「Tensor Parallel（TP=2）は PCIe の通信待ちで遅.
+
+**転用示唆:** 本業
+
+### 7. 【2026年振り返り】1人でマルチAI体制を回して分かった「増やす」より「絞る・縛る」の運用術（図表＆テンプレ付）
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/boraemon2000/items/49cb88bd85e34c1b547a)
+
+> はじめに：2026年、「AIをたくさん使う」から「AI組織をどう維持するか」へ 2026年も残りわずかになりました。 今年1年、1人で「メディア運営・SNS運用・クライアントワーク」の3本柱をマルチAI体制で回し続けた結果、手元に積み上がったのはこんな数字です。
+
+**転用示唆:** 本業
+
+### 8. 【2026年振り返り】1人でマルチAI体制を回して分かった「増やす」より「絞る・縛る」の運用術（図表＆テンプレ付）
+**出典:** 個人開発タグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/boraemon2000/items/49cb88bd85e34c1b547a)
+
+> はじめに：2026年、「AIをたくさん使う」から「AI組織をどう維持するか」へ 2026年も残りわずかになりました。 今年1年、1人で「メディア運営・SNS運用・クライアントワーク」の3本柱をマルチAI体制で回し続けた結果、手元に積み上がったのはこんな数字です。
+
+**転用示唆:** 本業
+
+### 9. Google、Gemini 4 のコード窃取を SEC に開示など、12/30 の AI ニュース
+**出典:** AIタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/xdaily/items/cb6e08a1600d44f21607)
+
+> 開発に関わる AI のニュースを毎朝まとめています。 各項目の最後に出典へのリンクを付けています。 2026年12月30日更新。
+
+**転用示唆:** 本業
+
+### 10. Google、Gemini 4 のコード窃取を SEC に開示など、12/30 の AI ニュース
+**出典:** LLMタグが付けられた新着記事 - Qiita | [記事リンク](https://qiita.com/xdaily/items/cb6e08a1600d44f21607)
+
+> 開発に関わる AI のニュースを毎朝まとめています。 各項目の最後に出典へのリンクを付けています。 2026年12月30日更新。
 
 **転用示唆:** 本業
 
@@ -82,76 +82,76 @@
 
 ## Zenn Trending
 
-### 1. remove.bg API 終了後の移行ガイド：Python・Node.js・n8n の既存スクリプトを 1 行書き換えで復旧する検証メモ
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/yixiao_lab/articles/e6e1fab5c976dc)
+### 1. AIエージェントは長い会話をどう覚える？ Dot・Muse・Gemini Context Hub
+**出典:** Zennの「ChatGPT」のフィード | [記事リンク](https://zenn.dev/volcane/articles/2a8de5d0cbf0f8)
 
-> 2026 年 12 月 1 日の remove. 2026 年 12 月 1 日をもって remove. bg の独立版 Web サイト・デスクトップアプリ・セルフサービス API が終了し、Web ユーザーは Canva へ、セルフサ.
-
-**転用示唆:** 本業
-
-### 2. ポケモンマンホールの位置情報のずれを、UGCの撮影位置で直した
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/nishiokya/articles/7535241558537f)
-
-> 全国のポケふた（ポケモンマンホール）496か所を、1枚の Google マップにまとめています。 元になる一覧は、ポケモン公式サイトから集めたデータです。 ただ、公式のデータだけでは分からないことがあります。
+> AIエージェントを毎日使っていると、昨日決めた仕様を今日も覚えていてほしい、と思う場面が増えてきます。 長いチャットを続ければ、いずれLLMのコンテキストウィンドウは上限に達するはずです。 では、コンテキスト管理はどのように設計すればよいのでしょうか。
 
 **転用示唆:** 本業
 
-### 3. OWL-ViT・Create ML・Faster R-CNNでマンホールの蓋の検出精度を比べた
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/nishiokya/articles/17f3fc71430812)
+### 2. AI に文章を勝手に変えられるのが怖い人へ：Ctrl+K 差分承認の安心感（syki）
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/youshin/articles/syki-ctrl-k-ghost-diff-approval)
 
-> 趣味で作っているポケふた写真館では、投稿されたポケふた（ポケモンマンホール）の写真を、一覧で正方形に切り抜いて表示しています。 蓋が中央に来るように切り抜くには、写真のどこに蓋があるかを示す矩形が必要です。 矩形を求める方法を3つ試し、同じ正解データで比べました。
-
-**転用示唆:** 本業
-
-### 4. ロジスティック回帰のpairwiseランキングで代表写真を選ぶ
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/nishiokya/articles/0c873c0d507af5)
-
-> 趣味で作っているポケふた写真館では、同じポケふた（ポケモンマンホール）に複数の写真が投稿されます。 一覧で最初に見せる代表写真を選ぶために、同じ蓋の写真を人が2枚ずつ比べ、その記録から並べ方を学習させました。 このように2枚の比較から順位を学ぶ方法を、pairwise（ペアワイズ）ランキングと呼びます。
+> syki は、思いついた瞬間に開いて書ける、ローカルファーストの Markdown スクラッチパッドです。 メモはクラウドに送らず、補完・判断・整形は手元の小型モデル群が担当します。 エディタ上で押すショートカット 3 つだけで、役割がきれいに分かれています。
 
 **転用示唆:** 本業
 
-### 5. Claude Code の定期実行で、遅れた古い回に成果物を上書きさせない設計
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/handa_lab/articles/26-scheduled-run-old-write)
+### 3. Claude Code に事業を任せて 1 週間の使用量を測ったら、自動で動く分は 8% だった
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/showgo/articles/max-spare-capacity-no-extra-review)
 
-> Claude Code のデスクトップアプリで、手元の PC で動かす定期実行に日付ごとのレポートを作らせると、途中で外れた古い回が、後から同じファイルに書くことがあります。 この記事では、古い回の後書きで成果物が入れ替わらないようにする作り方を、20行ほどの例と実機の記録で示します。 確かめた環境は Windows 11、Python 3.
-
-**転用示唆:** 本業
-
-### 6. Soccermaticsで学ぶサッカーデータ分析 第14回｜加速と減速の指標を計算してみる（発展）
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/winuim/articles/soccermatics-14-acceleration)
-
-> 走行距離がほとんど変わらないのに、加速の回数が2回から50回に増えました。 試合も選手も同じです。 何を変えたらこんな差が出たのか、順に見ていきます。
+> Claude Code を MAX プランで使っていて、余った分の使い道や、何が使用量の枠を使っているのかが気になる個人開発者向けの記録です。 個人の事業を Claude Code に任せている僕の、1 週間の使用量の内訳と、余力で任せた 3 つの作業の 1 か月後を載せます。 同じ内訳を自分の Mac で出すコードも付けました。
 
 **転用示唆:** 本業
 
-### 7. Zero-Drift Medical Fact Linting in Static HTML (2026-12-29 #659)
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/drtaivietnam/articles/754fd721c24fcb)
+### 4. 統治型GraphRAG基盤 Ariadne 技術ホワイトペーパー v23.0
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/ariadne_rag/books/ariadne-whitepaper-v23)
 
-> [英語記事] Engineering log #659 on Dec 29, 2026 explains how we test static JSON-LD in Python. We use the bilingual medical site at drtaivietnam. com as a real production example.
-
-**転用示唆:** 本業
-
-### 8. 朝会サマリー用にClaude CodeはosFoundryのチャンネルを何件まで読めるのか
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/bbt/articles/fcce9d16808fc6)
-
-> 外部のアシスタントがosFoundryのMessageチャンネルを読むために渡されるのは、これで全部である。 tools/list はサインインしていなくても返ってくる。 since も before もカーソルもない。
+> 「消さない・混ざらない・説明できる」時間軸GraphRAG、夜間18タスク自律監査（Night Crawler）、ゼロトラスト三層物理遮断、Docker隔離サンドボックス＆動的MCP連携までを完全網羅したAriadne公式技術書（v23. 0公開決定版・無料）。
 
 **転用示唆:** 本業
 
-### 9. 営業リストの CSV を Python で読む：BOM・文字コード・先頭の 0 が消える原因を確かめる
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/sales_list/articles/795c2fc24d503c)
+### 5. Claude CodeのCLAUDE.mdを分類しながら作る：書く場所と操作を制限する方法の選び方
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/ryo_papa_eng/articles/a6175ee6a1d245)
 
-> 会社の一覧を CSV で受け取ると、列名が読めない、文字化けで止まる、郵便番号と電話番号の先頭の 0 が消える、という場面があります。 この記事では、例示用の小さな CSV を Python で動かし、それぞれの原因を出力で確かめて、読み込み側・書き出し側の直し方を決めます。 UTF-8（BOM なし）・UTF-8（BOM 付き）・cp932（Shift_JIS 系）で同じ CSV を書き、先頭のバイトを比べる BOM 付きを utf-8 で読むと、1 列目の列名が壊れることを確かめる 文字コードを間違えたときの失敗のしかたを確かめ、順に試して読む関数を作る pandas の既定で読むと、.
+> md を作る手順を説明します。 伝えたい内容を、共有する相手と目的に応じてどこに書くか、また操作を制限したいときは何を使うかを順に決めます。 md は、Claude Codeにプロジェクトの決まりや作業上の前提を伝えるMarkdownファイルです。
 
 **転用示唆:** 本業
 
-### 10. TOEIC 問題集の写真を Claude で構造化した。1ページ約10円、ハマったのは型の設計だった
-**出典:** Zennの「Python」のフィード | [記事リンク](https://zenn.dev/horibe/articles/toeic-page-extractor)
+### 6. 6GB の GPU で、ブログのアイキャッチ画像を毎朝 AI に描かせる
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/tokeisan081/articles/zcommunity-post-0152)
 
-> TOEIC 公式問題集のページを写真に撮るだけで、英文、訳、選択肢、正解、解説をセクションごとに分けたデータにしたかった。 最初に考えたのは「これは機械学習が必要なのか？ この記事では問題集の本文は載せていない。
+> この記事は、自宅サーバーで運営しているコミュニティサイト「Zコミュニティ」の記事の転載です。 元の記事： 自宅のサーバー heaven で動かしている Z コミュニティに、今朝は AI の機能を2つ足しました。 画像を描くのに使っているのは、6GB しかない RTX 3050 です。
+
+**転用示唆:** 本業
+
+### 7. 2026年 大学院生・研究者向け論文サーベイ＆文献レビューAIツールおすすめ6選（実測比較）
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/drrabbitai/articles/19b617495d564b)
+
+> 英語論文サーベイの壁は大量PDFの網羅抽出と日本語整理・Python/R作図・引用検証の分断だ。 院生目線で主要6ツールを実測比較した。 系統的レビューと比較表の王道は #1 Elicit だ。
+
+**転用示唆:** 本業
+
+### 8. AIエージェントの役割を分けたのに、設計役が画面のことまで決めた：1つの設計書を2つのAIに書かせた失敗
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/kyomodokka/articles/9d1eb598eb60ed)
+
+> 技術の設計をするAI（設計役）と、画面を考えるAI（画面役）に、相談しながら1つの設計書を書いてもらいました。 設計役は、画面役に聞いていませんでした。 このやり方は、約14時間でやめました。
+
+**転用示唆:** 本業
+
+### 9. 公開前ゲートの次に要るのは「増え続けるものの定期採点」― SKILL.mdのeval設計を、自己増殖型ナレッジベースの劣化検知に転用する
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/taichiendoh/articles/eval-sampling-knowledge-base-decay-detection)
+
+> Qiitaでは、Claude Code×Obsidianで「使うほど自動で増えていくナレッジベース（LLM Wiki）」を作る記事と、Anthropic公式のskill-creatorでSKILL. mdを設計・評価する記事が、ほぼ同じ時期に確かな反応を集めている。 json）で合否を判定するという、評価のサイクルを標準装備している（anthropics/skills, skill-crea.
+
+**転用示唆:** 本業
+
+### 10. Claude Code を API 経由で使うときの設定手順と、404/413/バックグラウンド課金を避ける実務メモ
+**出典:** Zennの「AI」のフィード | [記事リンク](https://zenn.dev/getapipro/articles/4cd470151e82d6)
+
+> Claude Code を自社の従量課金キーや API ゲートウェイ経由で動かすと、環境変数 1 つの末尾スラッシュやバックグラウンドの軽量モデル呼び出しで、思いがけず 404 や 413 にぶつかります。 Claude Code は Anthropic ネイティブの /v1/messages を叩きます。 ANTHROPIC_BASE_URL の末尾に /v1.
 
 **転用示唆:** 本業
 
 ---
 
-*Generated by content-hub at 12:55 JST*
+*Generated by content-hub at 11:05 JST*
