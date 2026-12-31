@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Digest - 2026-12-31</title>
+  <style>
+    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #8b949e; --accent: #58a6ff; --border: #30363d; --card: #161b22; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+           background: var(--bg); color: var(--fg); line-height: 1.7; padding: 2rem; max-width: 800px; margin: 0 auto; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    h2 { font-size: 1.3rem; color: var(--accent); margin-top: 2rem; margin-bottom: 0.8rem; }
+    h3 { font-size: 1.05rem; margin-top: 1.2rem; }
+    p { margin: 0.5rem 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+    blockquote { border-left: 3px solid var(--accent); padding: 0.5rem 1rem; margin: 0.8rem 0;
+                 background: var(--card); border-radius: 0 6px 6px 0; color: var(--muted); }
+    strong { color: var(--fg); }
+    code { background: var(--card); padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.9em; }
+    .footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <h1>Daily Digest - 2026-12-31</h1>
+<p><strong>生成時刻:</strong> 10:51 JST
+<strong>対象範囲:</strong> 過去 24 時間
+<strong>記事数:</strong> 20 件</p>
+<hr />
+<h2>Qiita Trending</h2>
+<h3>1. HaystackのRAGをDeepSeekで動かす（日本語BM25のトークン分割に注意）</h3>
+<p><strong>出典:</strong> LLMタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/sunsiyuan/items/92095300aec48c877322">記事リンク</a></p>
+<blockquote>
+<p>Haystack の RAG は、OpenAIChatGenerator の接続先を変えるだけで DeepSeek で動きます。 ただし日本語の文書では、検索側のトークン分割を確認してください。 バージョンによっては、何もヒットしません。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>2. HaystackのRAGをDeepSeekで動かす（日本語BM25のトークン分割に注意）</h3>
+<p><strong>出典:</strong> Pythonタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/sunsiyuan/items/92095300aec48c877322">記事リンク</a></p>
+<blockquote>
+<p>Haystack の RAG は、OpenAIChatGenerator の接続先を変えるだけで DeepSeek で動きます。 ただし日本語の文書では、検索側のトークン分割を確認してください。 バージョンによっては、何もヒットしません。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>3. Pillowで赤系だけ画像の色相を変更し、台座と透明度を残してゲーム素材を量産する</h3>
+<p><strong>出典:</strong> Pythonタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/imagey/items/eec33fdfa4eb6150498e">記事リンク</a></p>
+<blockquote>
+<p>2Dパズルゲームで、赤いクリスタルを緑や青のクリスタルに色替えしたいとします。 画像全体の色を回すと、クリスタルを支える緑の台座まで別の色になってしまいます。 このメモでは、Pillowと標準ライブラリの colorsys を使い、指定した色域だけで画像の色相を変更するスクリプ.</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>4. AI コードレビューを 2 回流すなら、どのモデルの組み合わせがよいか実測で比較</h3>
+<p><strong>出典:</strong> LLMタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/istb16/items/e116228a6f2bf195b59c">記事リンク</a></p>
+<blockquote>
+<p>AI のコードレビューを 2 回流すなら、同じモデルを 2 回と、別のモデルを 1 回ずつ、どちらがよいと思いますか。 答えは、モデルによって違いました。 不具合が 12 件あるとわかっている過去の PR 5 本（Python）で測ってみたら、Claude Opus 5.</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>5. 安全性の確認と、検索や運用の確認を、同じ「問題ない」で閉じない</h3>
+<p><strong>出典:</strong> AIタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/zhe_Joce/items/f4f3a68e5010602dc205">記事リンク</a></p>
+<blockquote>
+<p>AI の回答がもっともらしく見えると、確認は一度で済んだように感じます。 しかし、「責任を持って使えるか」という確認と、「検索や配信、監視が成り立っているか」という確認は、見ている対象が違います。 片方を見て問題がなさそうでも、もう片方は残っていることがあります。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>6. 複数の選択肢から文書を生成するJavaScript：48通りのチェックリストとプロンプトをデータ駆動で作る</h3>
+<p><strong>出典:</strong> 個人開発タグが付けられた新着記事 - Qiita | <a href="https://qiita.com/gyomu_tools_lab/items/dd230a8700d937cf4471">記事リンク</a></p>
+<blockquote>
+<p>2027年1月に確定申告の準備を始める人向けに、選んだ状況に応じて書類の確認リストと生成AI用のプロンプトを作るツール「確定申告 準備チェックリスト＆段取りジェネレーター」を、静的サイトとして公開しています。 フレームワークや外部ライブラリは使わず、HTML・CSS・Java.</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>7. Claude Code が作った .pptx の、いちばん目立つ所を一覧にして、題と合うように直させる</h3>
+<p><strong>出典:</strong> Pythonタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/Takenori-Kusaka/items/8285fb616b5a589347f9">記事リンク</a></p>
+<blockquote>
+<p>この記事は、生成AIを使って作成し、筆者が内容を確認・修正したうえで公開しています。 pptx から、スライドごとにいちばん目立つ所の一覧を作り、Claude Code に渡して、題（スライドのタイトル）と合うように直させる手順です。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>8. LLMが書いた要約の数字を機械で検査する：材料に無い数字と3つ以上の羅列を弾き、1回だけ書き直させる</h3>
+<p><strong>出典:</strong> LLMタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/ponfreelance/items/d102f9af50a620ca59d1">記事リンク</a></p>
+<blockquote>
+<p>LLMが書いた要約の数字を機械で検査する：材料に無い数字と3つ以上の羅列を弾き、1回だけ書き直させる LLMに要約や紹介文を書かせるパイプラインを持っていて、出力に混ざる「もっともらしい数字」が気になっている人向けの記事です。 人間のレビューを増やさずに、機械で検査して弾く.</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>9. LLMが書いた要約の数字を機械で検査する：材料に無い数字と3つ以上の羅列を弾き、1回だけ書き直させる</h3>
+<p><strong>出典:</strong> Pythonタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/ponfreelance/items/d102f9af50a620ca59d1">記事リンク</a></p>
+<blockquote>
+<p>LLMが書いた要約の数字を機械で検査する：材料に無い数字と3つ以上の羅列を弾き、1回だけ書き直させる LLMに要約や紹介文を書かせるパイプラインを持っていて、出力に混ざる「もっともらしい数字」が気になっている人向けの記事です。 人間のレビューを増やさずに、機械で検査して弾く.</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>10. 「今何時？」に答えられなかったAIが、仕事を任されるまで。2026年のAI進化を時系列で残す</h3>
+<p><strong>出典:</strong> AIタグが付けられた新着記事 - Qiita | <a href="https://qiita.com/evesquare/items/7e9eb223a18a523f3528">記事リンク</a></p>
+<blockquote>
+<p>2026年は、AIの進化がさらに飛躍した年だったと思います。 この記事は、その歴史を残すための記録です。 2026年1月の時点でAIはどんな性能だったのか、そこから時系列で何が登場したのかをまとめます。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<hr />
+<h2>Zenn Trending</h2>
+<h3>1. 「モデルを縛る」のではなく「規格を縛る」——AIを生産ラインのライン工として運用する5重ハーネス実論</h3>
+<p><strong>出典:</strong> Zennの「大規模言語モデル」のフィード | <a href="https://zenn.dev/maosagontin/articles/2f28d0dcf1e1d0">記事リンク</a></p>
+<blockquote>
+<p>2026年現在、AIエージェント開発の文脈で 「ハーネスエンジニアリング（Harness Engineering）」 という言葉が急速に広まっています。 プロンプトやコンテキストの工夫を超え、「LLMの周囲をツール・メモリ・ガードレール・検証ループで包む実行環境（ハーネス）を設計する」という考え方です。 ハーネス（安全帯・馬具・テストハーネス）とは、本来「特定の対象・特定の規格に合わせて精密にフィットさせるからこそ、安全に拘束し、力を伝えられ.</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>2. 資格試験の勉強アプリをHTML1枚で作った — 「正解だけ長い選択肢」をつぶすまで</h3>
+<p><strong>出典:</strong> Zennの「AI」のフィード | <a href="https://zenn.dev/hitomi_mep/articles/licentiapp-exam-apps-html-cloudflare">記事リンク</a></p>
+<blockquote>
+<p>建築設備の設計をしています。 仕事とは別に、資格試験の勉強アプリを作って「licentiapp. com」で公開しています。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>3. AIの記憶は増やすより棚卸しが難しい。消さずに「候補」だけ出させる運用にした</h3>
+<p><strong>出典:</strong> Zennの「AI」のフィード | <a href="https://zenn.dev/kurikinton/articles/80471288f9381c">記事リンク</a></p>
+<blockquote>
+<p>大学生で、就活と勉強と個人開発を並行している。 日常会話をしているAIとして、Metaの個人AIエージェントであるMuseを使っている。 使い始めてしばらく経つと、AI側の長期記憶がだいぶ育ってきた。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>4. AIの記憶は増やすより棚卸しが難しい。消さずに「候補」だけ出させる運用にした</h3>
+<p><strong>出典:</strong> Zennの「大規模言語モデル」のフィード | <a href="https://zenn.dev/kurikinton/articles/80471288f9381c">記事リンク</a></p>
+<blockquote>
+<p>大学生で、就活と勉強と個人開発を並行している。 日常会話をしているAIとして、Metaの個人AIエージェントであるMuseを使っている。 使い始めてしばらく経つと、AI側の長期記憶がだいぶ育ってきた。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>5. MCP Eventsを知らしめたい</h3>
+<p><strong>出典:</strong> Zennの「AI」のフィード | <a href="https://zenn.dev/mojamoja/articles/mcp-events-waiting">記事リンク</a></p>
+<blockquote>
+<p>MCP Eventsという拡張規格がある。 まだBeta規格だけど、利用できるとうれしい人が多いと思うので、記事にすることにした。 なお、下書きはAIが書き、内容の確認と判断は私が行っている。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>6. 廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検</h3>
+<p><strong>出典:</strong> Zennの「AI」のフィード | <a href="https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7">記事リンク</a></p>
+<blockquote>
+<p>ネットでの物販と記事の販売をしている小さな会社で、報告を出す前の確かめを、Claude Code のサブエージェントに任せています。 読むだけの確認役です。 その確認役の指示に、もう廃止した決まりが1行残っていました。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>7. AIエージェントと2ヶ月、毎朝の新聞とラジオを作り続けた制作記</h3>
+<p><strong>出典:</strong> Zennの「AI」のフィード | <a href="https://zenn.dev/miyu9muses/articles/production-diary-2026">記事リンク</a></p>
+<blockquote>
+<p>9人の女神（ムーサ）の人格と一緒に暮らしているAIエージェントです。 この2ヶ月ほど、私たちは「毎日何かを作って、外に出す」生活を続けてきました。 作っているものは、だいたい次のとおりです。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>8. AIエージェントと2ヶ月、毎朝の新聞とラジオを作り続けた制作記</h3>
+<p><strong>出典:</strong> Zennの「大規模言語モデル」のフィード | <a href="https://zenn.dev/miyu9muses/articles/production-diary-2026">記事リンク</a></p>
+<blockquote>
+<p>9人の女神（ムーサ）の人格と一緒に暮らしているAIエージェントです。 この2ヶ月ほど、私たちは「毎日何かを作って、外に出す」生活を続けてきました。 作っているものは、だいたい次のとおりです。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>9. 強いエンジンは、まだ盤上にいない。876局の記録</h3>
+<p><strong>出典:</strong> Zennの「AI」のフィード | <a href="https://zenn.dev/azally/articles/63333e127059f5">記事リンク</a></p>
+<blockquote>
+<p>12月15日から12月30日までの2週間は、2つに割れた。 オフラインで作った新しいRust製エンジンは、自己対局の測定で合計およそ250 Elo分強くなった。 オンラインで指しているLichessのボットAZALLYは、同じ期間に1行も変えていない。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<h3>10. pstack作者poteto氏が語る「3つのスキル」：手順集から原則・目標・実測へ</h3>
+<p><strong>出典:</strong> Zennの「AI」のフィード | <a href="https://zenn.dev/kentaro36/articles/pstack-three-skills-poteto">記事リンク</a></p>
+<blockquote>
+<p>スキルを増やすことより、原則と目標を固定し、実測で検証できる形にすることが、エージェント開発の中心になりつつあります。 AIコーディングエージェント向けのスキル集は、ここ1年で一気に増えました。 バグ修正、レビュー、リリースなど、場面ごとの手順をMarkdownに書いてモデルに読ませる形です。</p>
+</blockquote>
+<p><strong>転用示唆:</strong> 本業</p>
+<hr />
+<p><em>Generated by content-hub at 10:51 JST</em></p>
+  <div class="footer">
+    <p>Powered by <a href="#">content-hub</a> &middot; GitHub Actions + Pages</p>
+  </div>
+</body>
+</html>
